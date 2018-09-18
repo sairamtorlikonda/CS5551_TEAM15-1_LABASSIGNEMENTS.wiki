@@ -12,6 +12,8 @@ Partner mail Id : auc2b@mail.umkc.edu
 
 Partner Name : Adisekhar Raju Uppalapati
 
+Partner wiki link:[https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/wiki/Lab1](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/wiki/Lab1)
+
 
 To Create a Web app using angular JS,bootstrap
 
